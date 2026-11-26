@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Data & artifacts (never commit real datasets or trained models)
+data/
+results/
+*.parquet
+*.pickle
+*.pkl
+models/
+artifacts/
+
+# Environments
+.env
+.env.*
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.tox/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
